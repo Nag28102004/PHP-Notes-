@@ -1,2 +1,3 @@
 ﻿# PHP-Notes
- - Includes all the notes for php 
+ - Includes notes for php 
+
